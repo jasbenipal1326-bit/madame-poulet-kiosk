@@ -1,0 +1,762 @@
+.app-bar.MuiAppBar-root {
+    background: var(--app-paper);
+    color: var(--app-ink);
+    border-bottom: 1px solid var(--app-border);
+}
+
+.app-toolbar.MuiToolbar-root {
+    width: min(1120px, calc(100% - 32px));
+    min-height: 68px;
+    margin: auto;
+    padding: 0;
+    gap: 14px;
+}
+
+.brand-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: inherit;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.brand-link strong,
+.brand-link small {
+    display: block;
+}
+
+.brand-link strong {
+    font-family: Georgia, serif;
+    font-size: 19px;
+    line-height: 1.15;
+}
+
+.brand-link small {
+    margin-top: 3px;
+    color: var(--app-muted);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+}
+
+.brand-icon {
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    color: #fff;
+    background: #C62828;
+}
+
+.main-navigation {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin: 0 auto;
+}
+
+.main-navigation a {
+    padding: 10px 0;
+    color: var(--app-muted);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.main-navigation a.active,
+.main-navigation a:hover {
+    color: #C62828;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.nav-cart.MuiButton-root {
+    min-width: 88px;
+    padding-inline: 14px;
+}
+
+.nav-cart .MuiBadge-badge {
+    border: 2px solid #C62828;
+}
+
+.app-content {
+    width: min(1120px, calc(100% - 32px));
+    min-height: calc(100vh - 150px);
+    margin: 0 auto;
+}
+
+.offline-banner {
+    margin-top: 14px;
+}
+
+.hero-panel {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 390px;
+    margin-top: 24px;
+    overflow: hidden;
+    border-radius: 22px;
+    background: #fff0dc;
+}
+
+.hero-copy {
+    align-self: center;
+    padding: 40px clamp(24px, 5vw, 58px);
+}
+
+.hero-chip.MuiChip-root {
+    margin-bottom: 17px;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.hero-copy h1.MuiTypography-root {
+    margin: 0 0 14px;
+    font: 600 clamp(38px, 5vw, 60px)/1.02 Georgia, serif;
+    letter-spacing: -1.7px;
+}
+
+.hero-copy h1 span {
+    color: #C62828;
+}
+
+.hero-description.MuiTypography-root {
+    max-width: 440px;
+    margin-bottom: 22px;
+    color: #5d554b;
+    font-size: 16px;
+    line-height: 1.65;
+}
+
+.demo-note.MuiTypography-root {
+    margin-top: 13px;
+    color: #72685b;
+    font-size: 12px;
+}
+
+.hero-photo {
+    min-height: 360px;
+    background: linear-gradient(90deg, #fff0dc 0%, transparent 25%), url('https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=1200&q=85') center/cover no-repeat;
+}
+
+.menu-section,
+.api-section {
+    padding: 64px 0 20px;
+    scroll-margin-top: 84px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.section-kicker.MuiTypography-root {
+    color: #C62828;
+    font-size: 11px;
+    font-weight: 850;
+    letter-spacing: 1.3px;
+}
+
+.section-heading h2.MuiTypography-root,
+.page-title.MuiTypography-root {
+    margin-top: 5px;
+    font: 600 clamp(28px, 4vw, 39px)/1.12 Georgia, serif;
+}
+
+.section-aside.MuiTypography-root {
+    max-width: 300px;
+    padding-bottom: 5px;
+    color: var(--app-muted);
+    font-size: 13px;
+    text-align: right;
+}
+
+.menu-section>.MuiFormControl-root {
+    margin-bottom: 14px;
+}
+
+.category-row.MuiStack-root {
+    flex-wrap: wrap;
+    margin-bottom: 22px;
+    gap: 8px;
+}
+
+.category-row .MuiChip-root {
+    min-height: 36px;
+}
+
+.food-grid,
+.recipe-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.food-card.MuiCard-root {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid var(--app-border);
+    box-shadow: 0 5px 20px rgba(30, 20, 10, .055);
+}
+
+.food-card-delete.MuiIconButton-root {
+    position: absolute;
+    z-index: 2;
+    top: 8px;
+    right: 8px;
+    width: 40px;
+    height: 40px;
+    color: #d32f2f;
+    background: rgba(255, 255, 255, 0.94);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+}
+
+.food-card-image-link {
+    display: block;
+    height: 190px;
+    overflow: hidden;
+    background: #eee;
+}
+
+.food-card-image.MuiCardMedia-root {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .25s ease;
+}
+
+.food-card:hover .food-card-image {
+    transform: scale(1.035);
+}
+
+.food-card-content.MuiCardContent-root {
+    padding: 15px 16px 8px;
+}
+
+.food-card-content .MuiChip-root {
+    margin-bottom: 10px;
+}
+
+.food-card-title-row {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.food-card-title-row h3.MuiTypography-root {
+    font: 600 18px/1.2 Georgia, serif;
+}
+
+.food-price.MuiTypography-root {
+    flex-shrink: 0;
+    color: #C62828;
+    font-size: 14px;
+    font-weight: 850;
+}
+
+.food-description.MuiTypography-root {
+    min-height: 43px;
+    margin-top: 8px;
+    color: var(--app-muted);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.food-card-actions.MuiCardActions-root {
+    justify-content: space-between;
+    padding: 4px 16px 14px;
+}
+
+.api-section {
+    border-top: 1px solid var(--app-border);
+    margin-top: 50px;
+}
+
+.api-intro.MuiTypography-root {
+    max-width: 760px;
+    margin: -5px 0 18px;
+    color: var(--app-muted);
+    line-height: 1.6;
+}
+
+.recipe-card.MuiCard-root {
+    overflow: hidden;
+    border: 1px solid var(--app-border);
+}
+
+.recipe-card>img {
+    height: 160px;
+    object-fit: cover;
+    background: #eee;
+}
+
+.recipe-card .MuiCardContent-root h3 {
+    margin: 10px 0 6px;
+    font: 600 20px Georgia, serif;
+}
+
+.recipe-card .MuiCardContent-root p {
+    color: var(--app-muted);
+    font-size: 13px;
+}
+
+.loading-state.MuiStack-root {
+    min-height: 180px;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    color: var(--app-muted);
+}
+
+.api-alert {
+    margin: 18px 0;
+}
+
+.page-frame {
+    padding: 32px 0 56px;
+}
+
+.page-title.MuiTypography-root {
+    margin: 0 0 24px;
+}
+
+.detail-page>.MuiButton-root {
+    margin-bottom: 16px;
+}
+
+.detail-card.MuiCard-root {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    overflow: hidden;
+}
+
+.detail-card>img {
+    width: 100%;
+    height: 100%;
+    min-height: 430px;
+    object-fit: cover;
+}
+
+.detail-card>.MuiCardContent-root {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 15px;
+    padding: clamp(20px, 4vw, 40px);
+}
+
+.detail-card h1.MuiTypography-root {
+    margin: 0;
+    font: 600 clamp(30px, 4vw, 42px)/1.1 Georgia, serif;
+}
+
+.detail-card h2.MuiTypography-root {
+    font: 600 20px Georgia, serif;
+}
+
+.detail-price.MuiTypography-root {
+    color: #C62828;
+    font-size: 25px;
+    font-weight: 850;
+}
+
+.detail-price small {
+    color: var(--app-muted);
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.quantity-picker {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.quantity-picker .MuiIconButton-root {
+    min-width: 44px;
+    min-height: 44px;
+    border: 1px solid var(--app-border);
+}
+
+.cart-layout {
+    display: grid;
+    grid-template-columns: 1.3fr .7fr;
+    align-items: start;
+    gap: 20px;
+}
+
+.cart-layout .MuiCardContent-root {
+    padding: 22px;
+}
+
+.cart-layout h1.MuiTypography-root,
+.cart-layout h2.MuiTypography-root,
+.empty-card h1.MuiTypography-root {
+    margin: 0 0 18px;
+    font: 600 29px Georgia, serif;
+}
+
+.cart-list-item.MuiListItem-root {
+    gap: 8px;
+    padding-block: 14px;
+}
+
+.cart-item-image.MuiAvatar-root {
+    flex: 0 0 64px;
+    width: 64px;
+    height: 64px;
+    border-radius: 10px;
+}
+
+.cart-list-item .MuiListItemText-root {
+    min-width: 120px;
+}
+
+.quantity-picker.compact {
+    gap: 2px;
+}
+
+.quantity-picker.compact .MuiIconButton-root {
+    min-width: 38px;
+    min-height: 38px;
+}
+
+.line-total.MuiTypography-root {
+    min-width: 72px;
+    text-align: right;
+    font-weight: 800;
+}
+
+.cart-layout form {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.totals {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.totals>div {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 14px;
+}
+
+.grand-total {
+    padding-top: 12px;
+    font-size: 18px !important;
+}
+
+.simulation-note.MuiTypography-root {
+    color: var(--app-muted);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.empty-card .MuiCardContent-root {
+    display: grid;
+    justify-items: start;
+    gap: 14px;
+    padding: 28px;
+}
+
+.confirmation-page>.MuiCard-root {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.confirmation-page .MuiCardContent-root {
+    padding: clamp(22px, 5vw, 44px);
+}
+
+.confirmation-page h1.MuiTypography-root {
+    font: 600 34px Georgia, serif;
+}
+
+.success-mark {
+    color: #2e7d32;
+    font-size: 46px !important;
+    font-weight: 900 !important;
+}
+
+.confirmation-meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 10px;
+    background: rgba(128, 128, 128, .1);
+}
+
+.history-order-heading {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.history-order-heading h3.MuiTypography-root {
+    font: 600 20px Georgia, serif;
+}
+
+.history-order-heading p.MuiTypography-root {
+    margin-top: 4px;
+    color: var(--app-muted);
+    font-size: 13px;
+}
+
+.history-total.MuiTypography-root {
+    color: var(--app-muted);
+    font-size: 13px;
+}
+
+.recipe-dialog-backdrop {
+    position: fixed;
+    z-index: 1400;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    padding: 18px;
+    background: rgba(0, 0, 0, .55);
+}
+
+.recipe-dialog.MuiCard-root {
+    position: relative;
+    width: min(600px, 100%);
+    max-height: 85vh;
+    overflow-y: auto;
+}
+
+.dialog-close.MuiIconButton-root {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+.site-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    padding: 24px 16px;
+    color: var(--app-muted);
+    text-align: center;
+    font-size: 12px;
+}
+
+@media (max-width: 760px) {
+    .app-toolbar.MuiToolbar-root {
+        width: calc(100% - 24px);
+        min-height: 62px;
+        gap: 7px;
+    }
+
+    .brand-link strong {
+        font-size: 16px;
+    }
+
+    .brand-link small {
+        font-size: 8px;
+        letter-spacing: .8px;
+    }
+
+    .brand-icon {
+        width: 36px;
+        height: 36px;
+    }
+
+    .main-navigation {
+        gap: 13px;
+    }
+
+    .main-navigation a {
+        font-size: 12px;
+    }
+
+    .nav-cart.MuiButton-root {
+        min-width: 44px;
+        padding: 0 10px;
+    }
+
+    .nav-cart .MuiTypography-root {
+        display: none;
+    }
+
+    .app-content {
+        width: calc(100% - 28px);
+    }
+
+    .hero-panel {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-copy {
+        padding: 30px 24px 25px;
+    }
+
+    .hero-photo {
+        min-height: 240px;
+        background-image: url('https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=1000&q=85');
+    }
+
+    .food-grid,
+    .recipe-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .food-card-image-link {
+        height: 150px;
+    }
+
+    .detail-card.MuiCard-root {
+        grid-template-columns: 1fr;
+    }
+
+    .detail-card>img {
+        min-height: 260px;
+        max-height: 320px;
+    }
+
+    .cart-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .app-toolbar.MuiToolbar-root {
+        width: calc(100% - 18px);
+        gap: 3px;
+    }
+
+    .brand-link {
+        gap: 6px;
+    }
+
+    .brand-link strong {
+        font-size: 14px;
+    }
+
+    .brand-link small {
+        max-width: 120px;
+        font-size: 7px;
+        letter-spacing: .55px;
+    }
+
+    .brand-icon {
+        width: 32px;
+        height: 32px;
+    }
+
+    .main-navigation {
+        gap: 8px;
+    }
+
+    .main-navigation a:nth-child(2) {
+        display: none;
+    }
+
+    .main-navigation a {
+        font-size: 11px;
+    }
+
+    .nav-actions {
+        gap: 0;
+    }
+
+    .nav-actions .MuiIconButton-root {
+        padding: 7px;
+    }
+
+    .nav-cart.MuiButton-root {
+        min-width: 40px;
+        padding: 0 8px;
+    }
+
+    .hero-panel {
+        margin-top: 14px;
+        border-radius: 16px;
+    }
+
+    .hero-copy {
+        padding: 25px 19px 22px;
+    }
+
+    .hero-copy h1.MuiTypography-root {
+        font-size: 42px;
+    }
+
+    .hero-description.MuiTypography-root {
+        font-size: 15px;
+    }
+
+    .hero-photo {
+        min-height: 210px;
+    }
+
+    .menu-section,
+    .api-section {
+        padding-top: 42px;
+    }
+
+    .section-heading {
+        align-items: start;
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .section-aside.MuiTypography-root {
+        text-align: left;
+    }
+
+    .food-grid,
+    .recipe-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .food-card-image-link {
+        height: 205px;
+    }
+
+    .food-description.MuiTypography-root {
+        min-height: 0;
+    }
+
+    .cart-layout .MuiCardContent-root {
+        padding: 16px;
+    }
+
+    .cart-list-item.MuiListItem-root {
+        flex-wrap: wrap;
+        padding-right: 42px;
+    }
+
+    .cart-list-item .MuiListItemText-root {
+        flex: 1 1 calc(100% - 80px);
+    }
+
+    .cart-list-item .MuiListItemSecondaryAction-root {
+        top: 22px;
+    }
+
+    .line-total.MuiTypography-root {
+        margin-left: auto;
+    }
+}

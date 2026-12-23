@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title desc">
+  <title id="title">Wild mushroom wood-fired pizza</title>
+  <desc id="desc">Illustrated golden pizza topped with roasted mushrooms, cheese, and thyme.</desc>
+  <defs>
+    <linearGradient id="table" x2="1" y2="1"><stop stop-color="#d9d4bd"/><stop offset="1" stop-color="#a89a7b"/></linearGradient>
+    <radialGradient id="crust"><stop offset=".74" stop-color="#d68b45"/><stop offset=".87" stop-color="#f1c57e"/><stop offset="1" stop-color="#a74f2e"/></radialGradient>
+    <radialGradient id="sauce"><stop stop-color="#d88942"/><stop offset="1" stop-color="#a64928"/></radialGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feGaussianBlur stdDeviation="17"/></filter>
+  </defs>
+  <rect width="900" height="600" fill="url(#table)"/>
+  <path d="M0 180h900M0 435h900M220 0v600M700 0v600" stroke="#fff8e9" stroke-opacity=".12" stroke-width="4"/>
+  <ellipse cx="468" cy="322" rx="264" ry="220" fill="#382c1f" opacity=".3" filter="url(#shadow)"/>
+  <ellipse cx="450" cy="292" rx="250" ry="222" fill="#f2ead8"/>
+  <ellipse cx="450" cy="292" rx="230" ry="205" fill="url(#crust)"/>
+  <ellipse cx="450" cy="292" rx="197" ry="173" fill="url(#sauce)"/>
+  <g fill="#f4dda9" opacity=".9"><ellipse cx="388" cy="206" rx="40" ry="26"/><ellipse cx="518" cy="224" rx="44" ry="30"/><ellipse cx="548" cy="322" rx="38" ry="27"/><ellipse cx="420" cy="350" rx="44" ry="28"/><ellipse cx="342" cy="290" rx="37" ry="27"/></g>
+  <g fill="#76503a" stroke="#513827" stroke-width="5">
+    <path d="M354 190q-3-39 33-43 39 5 31 39l-6 28h-53z"/><path d="M475 267q-4-42 38-45 38 6 31 43l-7 27h-55z"/><path d="M389 296q-1-36 33-40 37 4 33 37l-7 26h-53z"/><path d="M537 191q-1-31 31-35 32 5 26 35l-5 24h-47z"/><path d="M476 363q-2-29 29-34 34 4 30 33l-6 22h-47z"/><path d="M313 331q0-30 30-34 31 4 27 33l-5 22h-47z"/>
+  </g>
+  <g fill="#c79b6a"><ellipse cx="385" cy="188" rx="19" ry="7"/><ellipse cx="512" cy="266" rx="21" ry="7"/><ellipse cx="416" cy="296" rx="17" ry="6"/><ellipse cx="568" cy="190" rx="15" ry="6"/></g>
+  <g fill="#4c6737"><path d="m414 236 42-19-3 6-39 17zM439 235l-7-17 5 1 7 15zM504 334l40-22-3 6-37 19zM531 328l-3-18 5 2 4 14zM348 250l-27-15 5-2 24 13z"/></g>
+  <g fill="#fff8e9" opacity=".55"><circle cx="180" cy="130" r="5"/><circle cx="730" cy="432" r="7"/><circle cx="700" cy="120" r="4"/></g>
+</svg>
